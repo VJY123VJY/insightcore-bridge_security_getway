@@ -1,0 +1,43 @@
+{
+    "$id": "https://insight-bridge.io/schemas/STACK_CONTRACT_v1.0.json",
+    "type": "object",
+    "properties": {
+        "contract_version": {
+            "type": "string",
+            "enum": [
+                "STACK_CONTRACT_v1.0"
+            ]
+        },
+        "payload": {
+            "type": "object",
+            "properties": {
+                "action": {
+                    "type": "string"
+                },
+                "user_id": {
+                    "type": "string"
+                },
+                "resource": {
+                    "type": "string"
+                },
+                "metadata": {
+                    "type": "object"
+                }
+            },
+            "required": [
+                "action",
+                "user_id",
+                "resource"
+            ]
+        },
+        "signature": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "contract_version",
+        "payload",
+        "signature"
+    ],
+    "additionalProperties": false
+}
